@@ -98,3 +98,5 @@ StyleCopReport.xml
 *.svclog
 *.scc
 
+# Ignore app settings with secrets
+appsettings.*.json
